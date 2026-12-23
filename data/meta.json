@@ -1,0 +1,60 @@
+{
+"name": "Bonsall",
+"title": "Bonsall Drive",
+"spawn": [
+10.0,
+-30.0
+],
+"spawnRoad": "High Street",
+"teleports": [
+[
+"Market Cross",
+10.0,
+-30.0,
+"High Street",
+[
+17.5,
+6.6
+]
+],
+[
+"St James's Church",
+87.0,
+167.0,
+"Church Street"
+],
+[
+"Barley Mow",
+-342.44,
+252.94,
+null
+],
+[
+"The Fountain",
+7.23,
+294.54,
+null
+],
+[
+"Via Gellia Mills",
+557.05,
+882.67,
+"Via Gellia"
+],
+[
+"Pig of Lead",
+484.05,
+829.7,
+"Via Gellia"
+],
+[
+"Uppertown",
+-530.0,
+198.0,
+null
+]
+],
+"build": "20261223112717",
+"regions": [],
+"regionTeleports": {}
+}
