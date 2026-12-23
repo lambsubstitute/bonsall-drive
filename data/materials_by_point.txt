@@ -1,0 +1,12 @@
+# Wall material of unlisted buildings, classified by eye from Mapillary photos (Ember Lane, March 2025).
+# <E> <N> <code>   point inside the building's footprint, British National Grid
+428021 358173 R:cfc4ab
+428023 358182 C:d6c9a8
+428030 358179 C:d6c9a8
+428039 358187 C:c9bfa8
+428047 358196 R:b9ac90
+428054 358194 R:b9ac90
+428057 358205 R:c2b697
+428048 358170 R:b39c78
+428051 358180 R:b39c78
+428036 358135 W

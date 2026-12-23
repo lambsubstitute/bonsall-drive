@@ -1,0 +1,6 @@
+# Wall material per listed building, classified by eye from its Wikimedia Commons photo (via Wikidata P18).
+# <NHLE list entry> <code>   (R = coursed limestone rubble with gritstone dressings)
+1248285 X
+1248286 R:b3aa98
+1263880 R:b9ae98
+1263911 S:b59a84

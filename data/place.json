@@ -1,0 +1,141 @@
+{
+ "name": "Bonsall",
+ "title": "Bonsall Drive",
+ "display": "Bonsall CP, Derbyshire Dales, Derbyshire, East Midlands, England, United Kingdom",
+ "lonlat": [
+  -1.5848255,
+  53.1214167
+ ],
+ "centre": [
+  427882.2,
+  358327.6
+ ],
+ "tile": [
+  426900,
+  357300,
+  428900,
+  359300
+ ],
+ "origin": [
+  427900.0,
+  358300.0
+ ],
+ "bbox_ll": "53.11163,-1.60009,53.13071,-1.56903",
+ "os_square": [
+  "SK"
+ ],
+ "rural": true,
+ "materials": {
+  "walls": [
+   [
+    "R:b9ae98",
+    30
+   ],
+   [
+    "R:c6bba2",
+    25
+   ],
+   [
+    "R:aea48f",
+    20
+   ],
+   [
+    "C:d2c6a8",
+    12
+   ],
+   [
+    "W",
+    8
+   ],
+   [
+    "S:b39c78",
+    5
+   ]
+  ],
+  "roofs": [
+   "8a8172",
+   "7b7467",
+   "5a5f68",
+   "62666c",
+   "6b6058"
+  ],
+  "boundary": "limestone"
+ },
+ "objects": [
+  [
+   "cross",
+   427917.5,
+   358293.4
+  ],
+  [
+   "steeple",
+   427979.7,
+   358131.4,
+   0.37
+  ]
+ ],
+ "spawn": {
+  "at": [
+   427910,
+   358330
+  ],
+  "face": [
+   427917.5,
+   358293.4
+  ],
+  "road": "High Street",
+  "label": "Market Cross"
+ },
+ "teleports": [
+  [
+   "St James's Church",
+   [
+    427987,
+    358133
+   ],
+   "Church Street"
+  ],
+  [
+   "Barley Mow",
+   "Barley Mow",
+   null
+  ],
+  [
+   "The Fountain",
+   "The Fountain",
+   null
+  ],
+  [
+   "Via Gellia Mills",
+   "Via Gellia Mills",
+   "Via Gellia"
+  ],
+  [
+   "Pig of Lead",
+   "Pig of Lead",
+   "Via Gellia"
+  ],
+  [
+   "Uppertown",
+   [
+    427370,
+    358102
+   ],
+   null
+  ]
+ ],
+ "tarmac": [
+  [
+   427917.5,
+   358293.4,
+   9.5
+  ]
+ ],
+ "align_outlines": true,
+ "outline_shifts": {
+  "way365515029": [
+   1.1,
+   1.4
+  ]
+ }
+}

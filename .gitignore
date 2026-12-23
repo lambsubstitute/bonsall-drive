@@ -1,0 +1,18 @@
+.venv/
+__pycache__/
+.DS_Store
+# large, re-downloadable or individually licensed source data
+data/*.tif
+data/*/lidar/
+data/*/horizon_*.npy
+data/os/
+data/commons/
+data/sheets/
+data/*/sheets/
+data/mly_thumbs/
+data/roof_model_raster.npy
+game/route_test.json
+*.log
+data/mapillary/
+data/test_route.json
+game/route_test*.json
